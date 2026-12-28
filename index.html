@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Tank Fall — скачати гру</title>
+<meta name="claude:search" content="Сторінка танкової гри Tank Fall з кнопками для ПК, Android і браузера. Суворий військовий стиль, танки з характеристиками, режими, локації та камуфляжі.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="avatar.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0c0d0b;color:#d9d8cf;font:17px/1.5 Oswald,Impact,system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header{display:flex;align-items:center;gap:12px;padding:12px 0}
+header img{width:56px;height:56px;border:2px solid #c9a227}
+header b{font-size:26px;letter-spacing:4px}
+.tape{height:14px;background:repeating-linear-gradient(-45deg,#c9a227 0 16px,#111 16px 32px)}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:center;padding:28px 0}
+.hero img,.shot{width:100%;display:block;border:1px solid #454838}
+h1{font-size:clamp(34px,6vw,56px);overflow-wrap:anywhere;line-height:1;margin:0 0 12px;text-transform:uppercase}
+h2{margin:48px 0 14px;text-transform:uppercase;letter-spacing:3px;border-left:8px solid #8e2b1d;padding-left:12px}
+h3{margin:2px 0;font-size:24px}
+p{margin:6px 0;color:#9d9f90;font-family:system-ui,sans-serif;font-size:15px}
+small{color:#c9a227;letter-spacing:2px}
+.btn{display:block;margin:10px 0;padding:13px;background:#c9a227;color:#0c0d0b;text-align:center;text-decoration:none;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.btn:not([href]){background:#23251d;color:#85877a;border:1px dashed #555846}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.card{background:#171912;border:1px solid #34372a;border-top:3px solid #5b6338;padding:14px}
+.st{display:flex;align-items:center;gap:8px;font-size:12px;margin:4px 0}
+.st em{font-style:normal;width:94px}.st i{flex:1;height:7px;background:#2b2d23}.st u{display:block;height:100%;background:#8a9452}.st s{text-decoration:none;width:44px;text-align:right}
+ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+li{border-bottom:4px solid #34372a;background:#171912;padding:8px}
+li b{display:block;height:40px;margin-bottom:4px}
+footer{margin-top:48px;padding:20px 0;text-align:center;color:#6f7164}
+#admin{margin-top:48px;border-top:1px solid #34372a;padding-top:16px}
+#admin form{display:grid;gap:8px;max-width:420px;margin-top:10px}#admin [hidden]{display:none}
+#admin input,#admin button{font:inherit;padding:10px;background:#171912;color:#d9d8cf;border:1px solid #555846}
+#admin button{cursor:pointer;color:#c9a227}
+#lang{margin-left:auto;font:inherit;background:none;color:#c9a227;border:1px solid #555846;padding:4px 12px;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="tape"></div>
+<div class="wrap">
+<header><img src="avatar.jpg" alt="Емблема Tank Fall"><b>TANK FALL</b><button id="lang" type="button"></button></header>
+<section class="hero">
+<img src="hero.jpg" alt="Танк в ангарі">
+<div><small data-en="STEEL STORM">СТАЛЕВИЙ ШТОРМ</small><h1 data-en="To battle, commander">До бою, командире</h1>
+<p data-en="Tank battles against bots and friends. 6 modes, 6 maps, 5 tanks.">Танкові бої проти ботів і друзів. 6 режимів, 6 локацій, 5 танків.</p>
+<a class="btn" id="pc">ПК — скоро</a><a class="btn" id="android">Android — скоро</a><a class="btn" id="web">Браузер — скоро</a></div>
+</section>
+<h2 data-en="Vehicles">Бойова техніка</h2><div class="grid">
+<div class="card"><small data-en="ALL-ROUNDER">УНІВЕРСАЛ</small><h3 data-en="RECRUIT">РЕКРУТ</h3><p data-en="Modern battle tank with reactive armor and an accurate gun">Сучасний ОБТ з динамічним захистом та точною гарматою</p><div class="st"><em data-en="ARMOR">БРОНЯ</em><i><u style="width:40%"></u></i><s>155</s></div><div class="st"><em data-en="DAMAGE">ШКОДА</em><i><u style="width:40%"></u></i><s>34</s></div><div class="st"><em data-en="RELOAD">ПЕРЕЗАРЯДКА</em><i><u style="width:50%"></u></i><s data-en="0.82 s">0.82 с</s></div><div class="st"><em data-en="SPEED">ШВИДКІСТЬ</em><i><u style="width:67%"></u></i><s>10.2</s></div><small data-en="FREE">БЕЗКОШТОВНО</small></div>
+<div class="card"><small data-en="INTERCEPTOR">ПЕРЕХОПЛЮВАЧ</small><h3 data-en="WASP">ОСА</h3><p data-en="Stealth tank with turbines, spoiler and a fast autocannon">Стелс-танк з турбінами, спойлером та швидкою автогарматою</p><div class="st"><em data-en="ARMOR">БРОНЯ</em><i><u style="width:34%"></u></i><s>132</s></div><div class="st"><em data-en="DAMAGE">ШКОДА</em><i><u style="width:33%"></u></i><s>28</s></div><div class="st"><em data-en="RELOAD">ПЕРЕЗАРЯДКА</em><i><u style="width:81%"></u></i><s data-en="0.51 s">0.51 с</s></div><div class="st"><em data-en="SPEED">ШВИДКІСТЬ</em><i><u style="width:95%"></u></i><s>14.5</s></div><small data-en="1500 COINS">1500 МОНЕТ</small></div>
+<div class="card"><small data-en="RAILGUN">РЕЙКОТРОН</small><h3 data-en="THUNDER">ГРІМ</h3><p data-en="Hunter with an electromagnetic railgun and radar">Мисливець з електромагнітною рейко-гарматою та радаром</p><div class="st"><em data-en="ARMOR">БРОНЯ</em><i><u style="width:42%"></u></i><s>163</s></div><div class="st"><em data-en="DAMAGE">ШКОДА</em><i><u style="width:74%"></u></i><s>63</s></div><div class="st"><em data-en="RELOAD">ПЕРЕЗАРЯДКА</em><i><u style="width:36%"></u></i><s data-en="1.13 s">1.13 с</s></div><div class="st"><em data-en="SPEED">ШВИДКІСТЬ</em><i><u style="width:63%"></u></i><s>9.6</s></div><small data-en="3500 COINS">3500 МОНЕТ</small></div>
+<div class="card"><small data-en="ASSAULT">ШТУРМОВИК</small><h3 data-en="MAMMOTH">МАМОНТ</h3><p data-en="Super-heavy fortress with a dozer blade, ERA blocks and a mortar">Надтяжка фортеця з відвалом, ERA-блоками та мортирою</p><div class="st"><em data-en="ARMOR">БРОНЯ</em><i><u style="width:84%"></u></i><s>326</s></div><div class="st"><em data-en="DAMAGE">ШКОДА</em><i><u style="width:56%"></u></i><s>48</s></div><div class="st"><em data-en="RELOAD">ПЕРЕЗАРЯДКА</em><i><u style="width:42%"></u></i><s data-en="0.98 s">0.98 с</s></div><div class="st"><em data-en="SPEED">ШВИДКІСТЬ</em><i><u style="width:52%"></u></i><s>8.0</s></div><small data-en="7500 COINS">7500 МОНЕТ</small></div>
+<div class="card"><small data-en="APEX">АПЕКС</small><h3 data-en="EMPEROR">ІМПЕРАТОР</h3><p data-en="Royal dreadnought: twin guns, rockets and a reactor">Королівський дредноут: дві гармати, ракети та реактор</p><div class="st"><em data-en="ARMOR">БРОНЯ</em><i><u style="width:72%"></u></i><s>279</s></div><div class="st"><em data-en="DAMAGE">ШКОДА</em><i><u style="width:69%"></u></i><s>58</s></div><div class="st"><em data-en="RELOAD">ПЕРЕЗАРЯДКА</em><i><u style="width:61%"></u></i><s data-en="0.67 s">0.67 с</s></div><div class="st"><em data-en="SPEED">ШВИДКІСТЬ</em><i><u style="width:79%"></u></i><s>12.0</s></div><small data-en="15000 COINS">15000 МОНЕТ</small></div>
+</div>
+<h2 data-en="Game modes">Режими</h2><div class="grid">
+<div class="card"><small>1 vs 7</small><h3 data-en="CLASSIC">КЛАСИКА</h3><p data-en="Solo against 7 tactical bots">Соло проти 7 тактичних ботів</p></div>
+<div class="card"><small>1 vs 1</small><h3 data-en="DUEL">ДУЕЛЬ</h3><p data-en="Fair fight against an Ace bot">Чесний бій проти Ас-бота</p></div>
+<div class="card"><small>3 vs 3</small><h3 data-en="SQUAD">ЗАГІН</h3><p data-en="You and 2 allies against 3 enemies">Ти і 2 союзники проти 3 ворогів</p></div>
+<div class="card"><small data-en="WAVES">ХВИЛІ</small><h3 data-en="SURVIVAL">ВИЖИВАННЯ</h3><p data-en="Endless waves + bosses">Нескінченні хвилі + боси</p></div>
+<div class="card"><small>FFA</small><h3 data-en="FREE FOR ALL">КОЖЕН ЗА СЕБЕ</h3><p data-en="8 tanks, everyone for themselves!">8 танків: усі проти всіх!</p></div>
+<div class="card"><small data-en="BOSS">БОС</small><h3 data-en="BOSS RAID">БОС-РЕЙД</h3><p data-en="Dreadnought + escort drones">Дредноут + дрони прикриття</p></div>
+</div>
+<h2 data-en="Battlefields">Театри бойових дій</h2><ul><li style="border-color:#33752d" data-en="FIELD">ПОЛЕ</li><li style="border-color:#b77f2d" data-en="DESERT">ПУСТЕЛЯ</li><li style="border-color:#4789c1" data-en="WINTER">ЗИМА</li><li style="border-color:#5b3d93" data-en="CITY">МІСТО</li><li style="border-color:#c13814" data-en="VOLCANO">ВУЛКАН</li><li style="border-color:#566b60" data-en="FACTORY">ЗАВОД</li></ul>
+<h2 data-en="Camouflages: 20">Камуфляжі: 20</h2><ul><li><b style="background:linear-gradient(135deg,#3d5433 55%,#23331e 55%)"></b><span data-en="OLIVE">ОЛИВА</span></li><li><b style="background:linear-gradient(135deg,#ad8c56 55%,#7a5933 55%)"></b><span data-en="DESERT">ПУСТЕЛЯ</span></li><li><b style="background:linear-gradient(135deg,#c1cedb 55%,#70849e 55%)"></b><span data-en="WINTER">ЗИМА</span></li><li><b style="background:linear-gradient(135deg,#383f49 55%,#1e232b 55%)"></b><span data-en="GRAPHITE">ГРАФІТ</span></li><li><b style="background:linear-gradient(135deg,#234c2d 55%,#142819 55%)"></b><span data-en="TAIGA">ТАЙГА</span></li><li><b style="background:linear-gradient(135deg,#195184 55%,#0f2b4c 55%)"></b><span data-en="OCEAN">ОКЕАН</span></li><li><b style="background:linear-gradient(135deg,#51596b 55%,#282d3d 55%)"></b><span data-en="METROPOLIS">МЕГАПОЛІС</span></li><li><b style="background:linear-gradient(135deg,#16213d 55%,#0a0f21 55%)"></b><span data-en="MIDNIGHT">ОПІВНІЧ</span></li><li><b style="background:linear-gradient(135deg,#d67016 55%,#1e140f 55%)"></b><span data-en="TIGER">ТИГР</span></li><li><b style="background:linear-gradient(135deg,#e0ad14 55%,#191c21 55%)"></b><span data-en="HAZARD">КАРАНТИН</span></li><li><b style="background:linear-gradient(135deg,#a3191e 55%,#1e070a 55%)"></b><span data-en="FURY">ФУРІЯ</span></li><li><b style="background:linear-gradient(135deg,#e093b2 55%,#3d2d47 55%)"></b><span data-en="SAKURA">САКУРА</span></li><li><b style="background:linear-gradient(135deg,#14844c 55%,#0a281c 55%)"></b><span data-en="VIPER">ГАДЮКА</span></li><li><b style="background:linear-gradient(135deg,#212328 55%,#0c0f11 55%)"></b><span data-en="CARBON">КАРБОН</span></li><li><b style="background:linear-gradient(135deg,#e0a323 55%,#84560f 55%)"></b><span data-en="GOLD">ЗОЛОТО</span></li><li><b style="background:linear-gradient(135deg,#4cbcef 55%,#143860 55%)"></b><span data-en="CRYO STORM">КРІО-ШТОРМ</span></li><li><b style="background:linear-gradient(135deg,#6bd61e 55%,#141e14 55%)"></b><span data-en="TOXIC">ТОКСИК</span></li><li><b style="background:linear-gradient(135deg,#1e1442 55%,#e0239e 55%)"></b><span data-en="NEON CYBER">НЕОН-КІБЕР</span></li><li><b style="background:linear-gradient(135deg,#1e1414 55%,#ea470a 55%)"></b><span data-en="LAVA STORM">ЛАВА-ШТОРМ</span></li><li><b style="background:linear-gradient(135deg,#160c38 55%,#8428e0 55%)"></b><span data-en="GALAXY">ГАЛАКТИКА</span></li></ul>
+<h2 data-en="Hangar">Ангар</h2><img class="shot" src="garage.jpg" alt="Зелений танк Tank Fall на платформі в ангарі">
+<div id="admin">
+<button id="open" data-en="Admin">Адмін</button>
+<form id="login" hidden><label for="pw" data-en="Password">Пароль</label><input id="pw" type="password" autocomplete="off"><button data-en="Sign in">Увійти</button></form>
+<form id="panel" hidden>
+<label for="l-pc" data-en="PC link">Посилання для ПК</label><input id="l-pc" type="url" placeholder="https://">
+<label for="l-android" data-en="APK link">Посилання на APK</label><input id="l-android" type="url" placeholder="https://">
+<label for="l-web" data-en="Web version link">Посилання на веб-версію</label><input id="l-web" type="url" placeholder="https://">
+<button data-en="Save">Зберегти</button></form>
+<p id="msg" role="status"></p>
+</div>
+<footer>TANK FALL</footer>
+</div>
+<div class="tape"></div>
+<script type="module">
+const $ = id => document.getElementById(id);
+const IDS = ["pc","android","web"];
+const TEXT = {
+  uk: { pc:["ПК — скоро","Скачати для ПК"], android:["Android — скоро","Скачати APK"], web:["Браузер — скоро","Грати в браузері"], saved:"Збережено", bad:"Неправильний пароль", deny:"Не вдалося зберегти: це може лише власник сторінки", off:"Збереження зараз недоступне", https:"Посилання має починатися з https://" },
+  en: { pc:["PC — soon","Download for PC"], android:["Android — soon","Download APK"], web:["Browser — soon","Play in browser"], saved:"Saved", bad:"Wrong password", deny:"Could not save: only the page owner can", off:"Saving is unavailable right now", https:"The link must start with https://" }
+};
+let lang = /^(uk|ru)/i.test(navigator.language) ? "uk" : "en";
+try { lang = localStorage.getItem("lang") || lang; } catch {}
+let links = {}, db = null;
+document.querySelectorAll("[data-en]").forEach(e => e.dataset.uk = e.textContent);
+function render() {
+  document.documentElement.lang = lang;
+  $("lang").textContent = lang === "uk" ? "EN" : "УКР";
+  document.querySelectorAll("[data-en]").forEach(e => e.textContent = e.dataset[lang]);
+  for (const id of IDS) {
+    const a = $(id), url = links[id], ok = typeof url === "string" && url.startsWith("https://");
+    a.textContent = TEXT[lang][id][ok ? 1 : 0];
+    if (ok) { a.href = url; a.target = "_blank"; a.rel = "noopener"; } else a.removeAttribute("href");
+  }
+}
+$("lang").onclick = () => { lang = lang === "uk" ? "en" : "uk"; try { localStorage.setItem("lang", lang); } catch {} $("msg").textContent = ""; render(); };
+render();
+$("open").onclick = () => { if ($("panel").hidden) $("login").hidden = !$("login").hidden; };
+$("login").onsubmit = async e => {
+  e.preventDefault();
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode($("pw").value));
+  const hex = [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2,"0")).join("");
+  if (hex !== "a2c3c430cfe925dcbc5c2290d620eaa0cec3fff109e526de7e8056678b1a58be") { $("msg").textContent = TEXT[lang].bad; return; }
+  $("login").hidden = true; $("panel").hidden = false; $("msg").textContent = "";
+  for (const id of IDS) $("l-"+id).value = links[id] || "";
+};
+$("panel").onsubmit = async e => {
+  e.preventDefault();
+  const data = {};
+  for (const id of IDS) {
+    data[id] = $("l-"+id).value.trim();
+    if (data[id] && !data[id].startsWith("https://")) { $("msg").textContent = TEXT[lang].https; return; }
+  }
+  if (!db) { $("msg").textContent = TEXT[lang].off; return; }
+  try { await db.doc("config/links").set(data); links = data; render(); $("msg").textContent = TEXT[lang].saved; }
+  catch { $("msg").textContent = TEXT[lang].deny; }
+};
+db = await window.claude?.use("db");
+db?.doc("config/links").onSnapshot(s => { if (s.exists) { links = s.data(); render(); } }, () => {});
+</script>
+</body>
+</html>
