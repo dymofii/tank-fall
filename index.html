@@ -88,7 +88,7 @@ const TEXT = {
 };
 let lang = /^(uk|ru)/i.test(navigator.language) ? "uk" : "en";
 try { lang = localStorage.getItem("lang") || lang; } catch {}
-let links = {}, db = null;
+let links = { pc: "https://github.com/dymofii/tank-fall/releases/download/d/TANK_FALL_EXE.zip", android: "https://github.com/dymofii/tank-fall/releases/download/d/tank_fall_phone.apk" }, db = null;
 document.querySelectorAll("[data-en]").forEach(e => e.dataset.uk = e.textContent);
 function render() {
   document.documentElement.lang = lang;
